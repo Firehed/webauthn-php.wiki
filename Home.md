@@ -6,7 +6,7 @@ Useful resources and references:
 - https://www.w3.org/TR/webauthn-3 Latest spec
 - https://github.com/passkeydeveloper/passkey-authenticator-aaguids: Passkey AAGUID information (community list)
 - https://github.com/w3c/webauthn/issues/1633 Some test vectors (unofficial)
-https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API MDN
+- https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API MDN
 - https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API/WebAuthn_extensions MDN - extensions
 - https://passkeys.dev/docs/tools-libraries/libraries/ other implementations
 - https://developers.google.com/identity/passkeys/developer-guide Google implementation guide
