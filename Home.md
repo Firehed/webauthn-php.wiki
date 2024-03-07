@@ -17,3 +17,8 @@ Useful resources and references:
   - https://github.com/googlesamples/android-play-safetynet/blob/master/server/java/src/main/java/OfflineVerify.java verification code
 - https://webauthn.me/debugger Flow/format debugger
 - https://github.com/publicsuffix/list/wiki/Format#formal-algorithm Public Suffix List (for rpId references)
+- https://fidoalliance.org/specs/fido-v2.0-id-20180227/fido-metadata-service-v2.0-id-20180227.html FIDO metadata service
+- https://fidoalliance.org/specs/common-specs/fido-registry-v2.1-ps-20191217.html#user-verification-methods FIDO registry of predefined values
+- https://chromium.googlesource.com/chromium/src/+/master/content/browser/webauth/client_data_json.md ClientDataJSON advice
+- https://www.iana.org/assignments/webauthn/webauthn.xhtml#webauthn-extension-ids IANA WebAuthn identifiers
+- https://github.com/MasterKale/SimpleWebAuthn/blob/master/packages/server/src/registration/verifications/verifyAttestationApple.ts typescript webauthn impl for some formats
