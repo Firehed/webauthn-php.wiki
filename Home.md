@@ -22,3 +22,4 @@ Useful resources and references:
 - https://chromium.googlesource.com/chromium/src/+/master/content/browser/webauth/client_data_json.md ClientDataJSON advice
 - https://www.iana.org/assignments/webauthn/webauthn.xhtml#webauthn-extension-ids IANA WebAuthn identifiers
 - https://github.com/MasterKale/SimpleWebAuthn/blob/master/packages/server/src/registration/verifications/verifyAttestationApple.ts typescript webauthn impl for some formats
+- https://www.secg.org/sec2-v2.pdf Elliptic curve references
